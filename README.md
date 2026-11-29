@@ -15,137 +15,7 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-### Daily Security Intelligence (2026-11-28)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* ![BaiZe Stars](https://img.shields.io/github/stars/Aqr325/BaiZe) [BaiZe](https://github.com/Aqr325/BaiZe) - BaiZe is a multi-agent autonomous penetration testing system with a dual-graph architecture, evidence traceability, and human-in-the-loop correction.
-
-#### Security of Agents
-
-*None today.*
-
----
-
-### Daily Security Intelligence (2026-11-27)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* [Nov 2026] **"Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion"** [[paper](https://arxiv.org/abs/2611.33470)]
-  > Presents an empirical study of dynamic reasoning for next-generation detection and response using LLM triage, reinforcement tuning, and adversarial evasion evaluation.
-
-* [Nov 2026] **"SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis"** [[paper](https://arxiv.org/abs/2611.33453)]
-  > Introduces an LLM-guided framework for threat-aware secondary asset identification using quantitative RTL analysis in hardware security verification.
-
-* [Nov 2026] **"Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries"** [[paper](https://arxiv.org/abs/2611.33486)]
-  > Benchmarks open-ended vulnerability discovery in Windows kernel binaries to evaluate frontier models' cybersecurity capabilities.
-
-#### Security of Agents
-
-* [Nov 2026] **"Confidence scores for gated automation of large language models"** [[paper](https://arxiv.org/abs/2611.33394)]
-  > Examines confidence scores for gating automation by LLM-based agents to reduce high-confidence errors and improve safe deployment.
-
-* [Nov 2026] **"FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal"** [[paper](https://arxiv.org/abs/2611.33879)]
-  > Proposes co-evolving safe disclosure and decision skills for LLM agents facing attackers who observe every refusal.
-
-* [Nov 2026] **"Poisoning Self-Evolving Security Policies in LLM Agents"** [[paper](https://arxiv.org/abs/2611.33385)]
-  > Shows that self-evolving security policies in LLM agents can be poisoned through the policy learning process itself.
-
-* ![ai-engineer-path Stars](https://img.shields.io/github/stars/acailic/ai-engineer-path) [ai-engineer-path](https://github.com/acailic/ai-engineer-path) - Provides a free self-study AI engineering course covering LLM agents, prompt-injection defense, evaluation, and production deployment.
-
----
-
-### Daily Security Intelligence (2026-11-26)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* [Nov 2026] **"A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas"** [[paper](https://arxiv.org/abs/2611.31797)]
-  > This paper presents a generative AI agent that emulates interactive human-driven vehicles for automated driving safety testing in urban areas.
-
-* ![shadownet-benchmark Stars](https://img.shields.io/github/stars/inwpu/shadownet-benchmark) [shadownet-benchmark](https://github.com/inwpu/shadownet-benchmark) - This repository offers an agentic penetration-testing benchmark with a shadow enterprise network for autonomous security agents.
-
-#### Security of Agents
-
-* [Nov 2026] **"ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection"** [[paper](https://arxiv.org/abs/2611.31424)]
-  > This paper shows how benign conversation history can be exploited to perform indirect prompt injection against LLM agents.
-
-* [Nov 2026] **"TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents"** [[paper](https://arxiv.org/abs/2611.31756)]
-  > This paper introduces a benchmark for testing adaptive conversational threats against tool-using AI agents.
-
-* [Nov 2026] **"Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability"** [[paper](https://arxiv.org/abs/2611.31833)]
-  > This paper proposes a tiered evaluation of AI interpretability methods to address threats to reliability, public trust, and contestability.
-
-* [Nov 2026] **"ExpGuard: Guarding Long-Horizon LLM Agents against Corrupted Experience"** [[paper](https://arxiv.org/abs/2611.32085)]
-  > This paper presents ExpGuard, a defense for long-horizon LLM agents against misleading or adversarial guidance from corrupted experience.
-
-* [Nov 2026] **"CAPTA: Identifying LLMs Behind AI Agents"** [[paper](https://arxiv.org/abs/2611.32686)]
-  > This paper proposes CAPTA to identify which LLM is behind an AI agent in remote-service interactions.
-
-* ![agentic-attack-detections Stars](https://img.shields.io/github/stars/ThreatDefence/agentic-attack-detections) [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) - This repository provides detection rules and IOCs for AI agent attack frameworks across multiple security platforms.
-
-* ![safe-anything Stars](https://img.shields.io/github/stars/erkamyaman/safe-anything) [safe-anything](https://github.com/erkamyaman/safe-anything) - This Rust vulnerability scanner finds XSS, SQL injection, leaked secrets, dependency CVEs, and AI agent setup weaknesses.
-
----
-
-### Daily Security Intelligence (2026-11-25)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* [Nov 2026] **"The Effect of Security-Focused Prompts on Reported Findings: A Controlled Experiment on 400 AI-Generated Web Applications"** [[paper](https://arxiv.org/abs/2611.28408)]
-  > A controlled experiment examines how security-focused prompts affect the security findings reported for 400 AI-generated web applications built by agentic coding tools.
-
-#### Security of Agents
-
-* [Nov 2026] **"Persuasion from Within: Model-Based Insider Attacks in Multi-Agent LLM Debate and Consensus"** [[paper](https://arxiv.org/abs/2611.28660)]
-  > The paper studies model-based insider attacks that can manipulate multi-agent LLM debate and consensus processes.
-
-* [Nov 2026] **"DoppelVet: Comparative Safety Verification for Self-Evolving Agents"** [[paper](https://arxiv.org/abs/2611.29306)]
-  > DoppelVet introduces comparative safety verification to prevent mistaken approvals from shaping the future behavior of self-evolving agents.
-
-* [Nov 2026] **"MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety"** [[paper](https://arxiv.org/abs/2611.29847)]
-  > MobileGrail learns compact on-device runtime guardrails that assess proposed actions to protect mobile GUI agents.
-
----
-
-### Daily Security Intelligence (2026-11-24)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-*None today.*
-
-#### Security of Agents
-
-* ![coregold-usdt-vcc-system-resilience-agent-security-isolation-guide Stars](https://img.shields.io/github/stars/laloli2145-star/coregold-usdt-vcc-system-resilience-agent-security-isolation-guide) [coregold-usdt-vcc-system-resilience-agent-security-isolation-guide](https://github.com/laloli2145-star/coregold-usdt-vcc-system-resilience-agent-security-isolation-guide) - A guide explaining how isolating virtual cards can protect AI subscriptions and cloud tools from single-point failures amid AI agent security concerns.
-
----
-
-### Daily Security Intelligence (2026-11-23)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-*None today.*
-
-#### Security of Agents
-
-* ![AgentSafety-Papers Stars](https://img.shields.io/github/stars/NY1024/AgentSafety-Papers) [AgentSafety-Papers](https://github.com/NY1024/AgentSafety-Papers) - Repository for daily tracking of LLM agent security papers on arXiv.
-
-* ![oasb Stars](https://img.shields.io/github/stars/opena2a-org/oasb) [oasb](https://github.com/opena2a-org/oasb) - Open Agent Security Benchmark with 223 attack scenarios, adapter interface, and MITRE ATLAS mapping.
-
-* ![red-team-blue-team-agent-fabric Stars](https://img.shields.io/github/stars/msaleme/red-team-blue-team-agent-fabric) [red-team-blue-team-agent-fabric](https://github.com/msaleme/red-team-blue-team-agent-fabric) - AI agent security harness for adversarial testing across MCP, A2A, x402/L402, governance, and supply chain risks.
-
----
+_No updates yet this week._
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
@@ -154,6 +24,15 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 > 📖 Papers collected from daily recommendations. Manual curated entries stay at the top.
 
 ### Agents for Security
+
+* [Nov 2026] **"SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis"** [[paper](https://arxiv.org/abs/2611.33453)]
+  > This paper presents SecID, an LLM-guided framework for threat-aware secondary asset identification with quantitative RTL analysis.
+
+* [Nov 2026] **"Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion"** [[paper](https://arxiv.org/abs/2611.33470)]
+  > This paper empirically studies LLM triage, reinforcement tuning, and adversarial evasion for next-generation detection and response.
+
+* [Nov 2026] **"Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries"** [[paper](https://arxiv.org/abs/2611.33486)]
+  > This paper benchmarks open-ended vulnerability discovery in Windows kernel binaries.
 
 * [Nov 2026] **"Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception?"** [[paper](https://arxiv.org/abs/2611.22589)]
   > LLM-driven honeypots for deception against LLM-driven attackers.
@@ -337,6 +216,36 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 * 📖 [Feb 2025] **"AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways."** *Zehang Deng (Swinburne University of Technology) et al.* ACM Computing Surveys. [[paper](https://dl.acm.org/doi/full/10.1145/3716628)]
 
 * 📖 [Feb 2024] **"Secret Collusion among AI Agents: Multi-Agent Deception via Steganography."** *Sumeet Ramesh Motwani (UC Berkeley) et al.* NeurIPS 2024. [[paper](https://arxiv.org/pdf/2402.07510)]
+
+* [Nov 2026] **"TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents"** [[paper](https://arxiv.org/abs/2611.31756)]
+  > This paper presents TACT-Bench, a benchmark for testing adaptive conversational threats against tool-use agents.
+
+* [Nov 2026] **"Poisoning Self-Evolving Security Policies in LLM Agents"** [[paper](https://arxiv.org/abs/2611.33385)]
+  > This paper studies poisoning attacks on self-evolving security policies in LLM agents.
+
+* [Nov 2026] **"Persuasion from Within: Model-Based Insider Attacks in Multi-Agent LLM Debate and Consensus"** [[paper](https://arxiv.org/abs/2611.28660)]
+  > This paper studies model-based insider attacks that use persuasion in multi-agent LLM debate and consensus.
+
+* [Nov 2026] **"MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety"** [[paper](https://arxiv.org/abs/2611.29847)]
+  > This paper presents MobileGrail, compact guardrails for on-device deployable mobile GUI agent safety.
+
+* [Nov 2026] **"FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal"** [[paper](https://arxiv.org/abs/2611.33879)]
+  > This paper introduces FORK, a method for co-evolving safe disclosure and decision skills against attackers who read every refusal.
+
+* [Nov 2026] **"ExpGuard: Guarding Long-Horizon LLM Agents against Corrupted Experience"** [[paper](https://arxiv.org/abs/2611.32085)]
+  > This paper introduces ExpGuard, a defense that guards long-horizon LLM agents against corrupted experience.
+
+* [Nov 2026] **"DoppelVet: Comparative Safety Verification for Self-Evolving Agents"** [[paper](https://arxiv.org/abs/2611.29306)]
+  > This paper presents DoppelVet, a comparative safety verification approach for self-evolving agents.
+
+* [Nov 2026] **"ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection"** [[paper](https://arxiv.org/abs/2611.31424)]
+  > This paper introduces ContextLure, an indirect prompt-injection attack that exploits benign conversation history.
+
+* [Nov 2026] **"Confidence scores for gated automation of large language models"** [[paper](https://arxiv.org/abs/2611.33394)]
+  > This paper investigates confidence scores for gated automation of large language models.
+
+* [Nov 2026] **"CAPTA: Identifying LLMs Behind AI Agents"** [[paper](https://arxiv.org/abs/2611.32686)]
+  > This paper presents CAPTA, a method for identifying the LLMs behind AI agents.
 
 * [Nov 2026] **"Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)"** [[paper](https://arxiv.org/abs/2611.26553)]
   > Focuses on auditing, investigating, and replicating security events involving LLM agents.
@@ -1037,6 +946,10 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 * ![agentic-radar Stars](https://img.shields.io/github/stars/splx-ai/agentic-radar) [agentic-radar](https://github.com/splx-ai/agentic-radar) - A security scanner for your LLM agentic workflows.
 
 * ![fast-llm-security-guardrails](https://img.shields.io/github/stars/ZenGuard-AI/fast-llm-security-guardrails) [fast-llm-security-guardrails](https://github.com/ZenGuard-AI/fast-llm-security-guardrails) - The fastest Trust Layer for AI Agents.
+
+* ![safe-anything Stars](https://img.shields.io/github/stars/erkamyaman/safe-anything) [safe-anything](https://github.com/erkamyaman/safe-anything) - This Rust vulnerability scanner detects XSS, SQL injection, leaked secrets, dependency CVEs, and AI agent setup weaknesses.
+
+* ![agentic-attack-detections Stars](https://img.shields.io/github/stars/ThreatDefence/agentic-attack-detections) [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) - This repository provides detection rules and indicators of compromise for AI agent attack frameworks across multiple security platforms.
 
 * ![agent-security Stars](https://img.shields.io/github/stars/solongate/agent-security) [agent-security](https://github.com/solongate/agent-security) - Local-first security gateway for AI coding agents, enforcing tool-call policies, detecting secrets, and auditing actions on-device.
 

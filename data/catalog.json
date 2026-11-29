@@ -118,6 +118,15 @@
       "first_seen": "2026-09-17"
     },
     {
+      "id": "arxiv:2611.33486",
+      "name": "Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries",
+      "url": "https://arxiv.org/abs/2611.33486",
+      "description": "This paper benchmarks open-ended vulnerability discovery in Windows kernel binaries.",
+      "category": "agents_for_security",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2505.14300",
       "name": "Beyond Black-Box Obfuscation: Mechanistic Analysis and Defense of White-Box Monitors",
       "url": "https://arxiv.org/abs/2505.14300",
@@ -269,6 +278,15 @@
       "category": "agents_for_security",
       "type": "paper",
       "first_seen": "2026-09-10"
+    },
+    {
+      "id": "arxiv:2611.33470",
+      "name": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+      "url": "https://arxiv.org/abs/2611.33470",
+      "description": "This paper empirically studies LLM triage, reinforcement tuning, and adversarial evasion for next-generation detection and response.",
+      "category": "agents_for_security",
+      "type": "paper",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arxiv:2606.03812",
@@ -476,6 +494,15 @@
       "category": "agents_for_security",
       "type": "paper",
       "first_seen": "2026-06-15"
+    },
+    {
+      "id": "arxiv:2611.33453",
+      "name": "SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis",
+      "url": "https://arxiv.org/abs/2611.33453",
+      "description": "This paper presents SecID, an LLM-guided framework for threat-aware secondary asset identification with quantitative RTL analysis.",
+      "category": "agents_for_security",
+      "type": "paper",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arxiv:2609.04159",
@@ -1009,6 +1036,15 @@
       "first_seen": "2026-11-14"
     },
     {
+      "id": "arxiv:2611.32686",
+      "name": "CAPTA: Identifying LLMs Behind AI Agents",
+      "url": "https://arxiv.org/abs/2611.32686",
+      "description": "This paper presents CAPTA, a method for identifying the LLMs behind AI agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2609.06433",
       "name": "Collision Snapshot Guided Time-Reversed Safety-Critical Scenario Generation",
       "url": "https://arxiv.org/abs/2609.06433",
@@ -1027,6 +1063,15 @@
       "first_seen": "2026-09-29"
     },
     {
+      "id": "arxiv:2611.33394",
+      "name": "Confidence scores for gated automation of large language models",
+      "url": "https://arxiv.org/abs/2611.33394",
+      "description": "This paper investigates confidence scores for gated automation of large language models.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2605.09045",
       "name": "Containment Verification: AI Safety Guarantees Independent of Alignment",
       "url": "https://arxiv.org/abs/2605.09045",
@@ -1034,6 +1079,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-07-01"
+    },
+    {
+      "id": "arxiv:2611.31424",
+      "name": "ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2611.31424",
+      "description": "This paper introduces ContextLure, an indirect prompt-injection attack that exploits benign conversation history.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arxiv:2609.05269",
@@ -1180,6 +1234,15 @@
       "first_seen": "2026-06-05"
     },
     {
+      "id": "arxiv:2611.29306",
+      "name": "DoppelVet: Comparative Safety Verification for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2611.29306",
+      "description": "This paper presents DoppelVet, a comparative safety verification approach for self-evolving agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2610.13116",
       "name": "DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design",
       "url": "https://arxiv.org/abs/2610.13116",
@@ -1252,6 +1315,15 @@
       "first_seen": "2026-10-14"
     },
     {
+      "id": "arxiv:2611.32085",
+      "name": "ExpGuard: Guarding Long-Horizon LLM Agents against Corrupted Experience",
+      "url": "https://arxiv.org/abs/2611.32085",
+      "description": "This paper introduces ExpGuard, a defense that guards long-horizon LLM agents against corrupted experience.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2608.08077",
       "name": "Explore, Map, Remember, Decide: A Benchmark for VLM Readiness in Safety-Critical Scenarios",
       "url": "https://arxiv.org/abs/2608.08077",
@@ -1277,6 +1349,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-07-07"
+    },
+    {
+      "id": "arxiv:2611.33879",
+      "name": "FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal",
+      "url": "https://arxiv.org/abs/2611.33879",
+      "description": "This paper introduces FORK, a method for co-evolving safe disclosure and decision skills against attackers who read every refusal.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arxiv:2611.13960",
@@ -1567,6 +1648,15 @@
       "first_seen": "2026-07-16"
     },
     {
+      "id": "arxiv:2611.29847",
+      "name": "MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety",
+      "url": "https://arxiv.org/abs/2611.29847",
+      "description": "This paper presents MobileGrail, compact guardrails for on-device deployable mobile GUI agent safety.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2608.17659",
       "name": "MobileWorldSafety: Benchmarking GUI Agent Safety Against Environmental Injection Attacks in Android Apps",
       "url": "https://arxiv.org/abs/2608.17659",
@@ -1684,6 +1774,15 @@
       "first_seen": "2026-07-11"
     },
     {
+      "id": "arxiv:2611.28660",
+      "name": "Persuasion from Within: Model-Based Insider Attacks in Multi-Agent LLM Debate and Consensus",
+      "url": "https://arxiv.org/abs/2611.28660",
+      "description": "This paper studies model-based insider attacks that use persuasion in multi-agent LLM debate and consensus.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2607.16199",
       "name": "PlanFlip: Attacking Multi-Agent LLM Systems via Planning-Phase Prompt Injection",
       "url": "https://arxiv.org/abs/2607.16199",
@@ -1709,6 +1808,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-05-28"
+    },
+    {
+      "id": "arxiv:2611.33385",
+      "name": "Poisoning Self-Evolving Security Policies in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.33385",
+      "description": "This paper studies poisoning attacks on self-evolving security policies in LLM agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
     },
     {
       "id": "arxiv:2605.27117",
@@ -2233,6 +2341,15 @@
       "first_seen": "2026-09-09"
     },
     {
+      "id": "arxiv:2611.31756",
+      "name": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2611.31756",
+      "description": "This paper presents TACT-Bench, a benchmark for testing adaptive conversational threats against tool-use agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "arxiv:2611.10411",
       "name": "Tail-risk-aware Agent Safety: Constraining Tail Risks Across Multi-step LLM Agent Workflows",
       "url": "https://arxiv.org/abs/2611.10411",
@@ -2632,6 +2749,16 @@
       "stars": 57
     },
     {
+      "id": "github:threatdefence/agentic-attack-detections",
+      "name": "agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "description": "This repository provides detection rules and indicators of compromise for AI agent attack frameworks across multiple security platforms.",
+      "category": "security_of_agents",
+      "type": "project",
+      "first_seen": "2026-11-29",
+      "stars": 828
+    },
+    {
       "id": "github:clear-capabilities/agentic-security",
       "name": "agentic-security",
       "url": "https://github.com/Clear-Capabilities/agentic-security",
@@ -2692,6 +2819,16 @@
       "stars": 3221
     },
     {
+      "id": "github:erkamyaman/safe-anything",
+      "name": "safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "This Rust vulnerability scanner detects XSS, SQL injection, leaked secrets, dependency CVEs, and AI agent setup weaknesses.",
+      "category": "security_of_agents",
+      "type": "project",
+      "first_seen": "2026-11-29",
+      "stars": 861
+    },
+    {
       "id": "github:jnmetacode/shellward",
       "name": "shellward",
       "url": "https://github.com/jnMetaCode/shellward",
@@ -2702,5 +2839,5 @@
       "stars": 140
     }
   ],
-  "last_rollup_week": null
+  "last_rollup_week": "2026-W48"
 }
