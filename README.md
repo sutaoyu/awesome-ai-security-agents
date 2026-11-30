@@ -15,7 +15,19 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-_No updates yet this week._
+### Daily Security Intelligence (2026-11-30)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![nullhawk Stars](https://img.shields.io/github/stars/anzal1/nullhawk) [nullhawk](https://github.com/anzal1/nullhawk) - A model-agnostic, multi-agent security hunting harness for bug bounty, offensive, and defensive work using your own coding agent and models.
+
+#### Security of Agents
+
+*None today.*
+
+---
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
