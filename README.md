@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-01)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models"** [[paper](https://arxiv.org/abs/2611.37553)]
+  > Uses large language models to perform pre-execution feasibility and safety review of chemical synthesis plans.
+
+* ![redwitness Stars](https://img.shields.io/github/stars/capture0x/redwitness) [redwitness](https://github.com/capture0x/redwitness) - Provides an AI penetration-testing platform that detects prompt injection, jailbreaks, data leaks, and poisoned MCP tools in LLM apps and agents.
+
+* ![ArtexPot Stars](https://img.shields.io/github/stars/NebuSec/ArtexPot) [ArtexPot](https://github.com/NebuSec/ArtexPot) - Offers honeypots designed to hack back against attacking agents.
+
+#### Security of Agents
+
+* [Dec 2026] **"Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"** [[paper](https://arxiv.org/abs/2611.35150)]
+  > Proposes a tri-LLM architecture for securing dynamic agentic AI systems against attacks.
+
+* [Dec 2026] **"Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass"** [[paper](https://arxiv.org/abs/2611.35673)]
+  > Presents lightweight AI control monitors that review agent actions in one forward pass to restrain powerful agents.
+
+* [Dec 2026] **"SudoBench: A Contextual Authorization Benchmark for LLM Agents"** [[paper](https://arxiv.org/abs/2611.35886)]
+  > Introduces a benchmark for contextual authorization so LLM agents can determine who issued an instruction and what that party may do.
+
+* [Dec 2026] **"A Proactive Longitudinal Clinical Agent for ICU Monitoring"** [[paper](https://arxiv.org/abs/2611.37906)]
+  > Describes a proactive longitudinal clinical agent that integrates evolving patient records for ICU monitoring.
+
+* [Dec 2026] **"Benign Reinforcement Learning Can Amplify Latent Backdoors"** [[paper](https://arxiv.org/abs/2611.35190)]
+  > Shows that benign reinforcement learning can amplify latent backdoors in language models.
+
+* ![coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide Stars](https://img.shields.io/github/stars/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) [coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide](https://github.com/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) - Explains how to sandbox agentic security tools and isolate payment credentials from experimental environments.
+
+---
+
 ### Daily Security Intelligence (2026-11-30)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
