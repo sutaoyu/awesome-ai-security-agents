@@ -15,6 +15,36 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-02)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![ai-agent-attack-signatures Stars](https://img.shields.io/github/stars/Raven-Gt/ai-agent-attack-signatures) [ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures) - Provides traffic signatures and detection methodology for AI-powered penetration-testing agents.
+
+#### Security of Agents
+
+* [Dec 2026] **"FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol"** [[paper](https://arxiv.org/abs/2612.00411)]
+  > Presents a verification-grounded protocol for reliable communication among LLM agents in high-stakes settings.
+
+* [Dec 2026] **"Policy-Constrained Causal Repair for Tool-Using Agents"** [[paper](https://arxiv.org/abs/2612.00565)]
+  > Introduces policy-constrained causal repair to prevent harmful tool-use behavior even when calls satisfy policy rules.
+
+* [Dec 2026] **"Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents"** [[paper](https://arxiv.org/abs/2612.00752)]
+  > Proposes a unified software complexity model to characterize the solvability boundary of AI coding agents.
+
+* [Dec 2026] **"GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents"** [[paper](https://arxiv.org/abs/2612.01127)]
+  > Defines a safety-aware, payment-agnostic commerce protocol for automotive and mobility agents.
+
+* [Dec 2026] **"VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks"** [[paper](https://arxiv.org/abs/2612.01196)]
+  > Evaluates the role-dependent safety of AI agents under social-engineering attacks.
+
+* [Dec 2026] **"DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems"** [[paper](https://arxiv.org/abs/2612.01744)]
+  > Introduces a training-free protocol to reduce execution traces that reveal multi-agent communication topologies.
+
+---
+
 ### Daily Security Intelligence (2026-12-01)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
