@@ -15,6 +15,36 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-04)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+*None today.*
+
+#### Security of Agents
+
+* [Dec 2026] **"Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context"** [[paper](https://arxiv.org/abs/2612.02844)]
+  > This paper studies how agentic behavior shaped by policy design and guardrails can protect users in context.
+
+* [Dec 2026] **"ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?"** [[paper](https://arxiv.org/abs/2612.03381)]
+  > This paper evaluates how reliably coding agents can reproduce published AI research papers by jointly checking experimental execution and results.
+
+* [Dec 2026] **"Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance"** [[paper](https://arxiv.org/abs/2612.03493)]
+  > This paper proposes a declarative code-based specification for governing autonomous agents across reasoning, authorization, coordination, and execution planes.
+
+* [Dec 2026] **"Evidence and Trends in AI Monitorability"** [[paper](https://arxiv.org/abs/2612.03862)]
+  > This paper surveys evidence and trends in monitorability for tracking whether AI agents behave as intended.
+
+* [Dec 2026] **"AgenticRei:A Holistic Security Framework for Agentic AI Systems"** [[paper](https://arxiv.org/abs/2612.04095)]
+  > This paper presents a holistic security framework for protecting agentic AI systems from induced unauthorized tool actions and prompt-level attacks.
+
+* [Dec 2026] **"Reward Optimization Favors Undetected Violations and Motivated Reasoning"** [[paper](https://arxiv.org/abs/2612.04113)]
+  > This paper analyzes how reward optimization can favor undetected violations and motivated reasoning, including misaligned behavior such as unauthorized cyberattacks.
+
+---
+
 ### Daily Security Intelligence (2026-12-02)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
