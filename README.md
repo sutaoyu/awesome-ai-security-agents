@@ -1074,6 +1074,7 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 * ![agentic-security Stars](https://img.shields.io/github/stars/Clear-Capabilities/agentic-security) [agentic-security](https://github.com/Clear-Capabilities/agentic-security) - Repository focused on running an agentic workforce with safety, security, and compliance as defaults.
 
 * ![LLM Guard Stars](https://img.shields.io/github/stars/protectai/llm-guard) [LLM Guard](https://github.com/protectai/llm-guard) - A leading open-source toolkit by Protect AI designed to secure LLM-based agents. It provides real-time sanitization, detects prompt injections, prevents data leakage, and mitigates toxic or harmful outputs before they reach the agent or user.
+* ![soloknuckle Stars](https://img.shields.io/github/stars/z99wE/soloknuckle) [soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for AI coding agents with secret scanning, command firewall, mutation scoring and MCP verdicts.
 
 ## ✍️ *Technical Blogs*
 
