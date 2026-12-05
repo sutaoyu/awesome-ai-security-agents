@@ -15,6 +15,38 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-05)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![Sec-ACE Stars](https://img.shields.io/github/stars/cisco-foundation-ai/Sec-ACE) [Sec-ACE](https://github.com/cisco-foundation-ai/Sec-ACE) - Sec-ACE is a capability exam for evaluating security agents.
+
+* ![parrier Stars](https://img.shields.io/github/stars/ichioda/parrier) [parrier](https://github.com/ichioda/parrier) - parrier is an agentic red-team harness for web and mobile security testing.
+
+#### Security of Agents
+
+* [Dec 2026] **"The Impossibility of Universal Alignment: What Must be Sacrificed?"** [[paper](https://arxiv.org/abs/2612.04420)]
+  > This paper argues that universal alignment is impossible when AI agents serve multiple stakeholders and examines what must be sacrificed.
+
+* [Dec 2026] **"TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises"** [[paper](https://arxiv.org/abs/2612.04470)]
+  > TagOut proposes safe restrictions on agent tools that avoid over-refusal and false promises.
+
+* [Dec 2026] **"Intelligence as a Resource"** [[paper](https://arxiv.org/abs/2612.04545)]
+  > This paper reconsiders AI safety, economics, and governance through the lens of intelligence as a resource.
+
+* [Dec 2026] **"A Game-Integrated On-Device Gaming Assistant"** [[paper](https://arxiv.org/abs/2612.04595)]
+  > This paper presents a game-integrated on-device assistant that helps players learn complex strategy games.
+
+* [Dec 2026] **"How to Create a Benchmark: Benchmark Best Practices in the Agentic Era"** [[paper](https://arxiv.org/abs/2612.05127)]
+  > This paper outlines best practices for creating benchmarks for autonomous, tool-using AI agents.
+
+* [Dec 2026] **"PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules"** [[paper](https://arxiv.org/abs/2612.05227)]
+  > PandaProbe introduces agents that improve by revising their own rules after mistakes in long, tool-using workflows.
+
+---
+
 ### Daily Security Intelligence (2026-12-04)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
