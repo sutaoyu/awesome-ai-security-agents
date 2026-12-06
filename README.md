@@ -15,145 +15,7 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-### Daily Security Intelligence (2026-12-05)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* ![Sec-ACE Stars](https://img.shields.io/github/stars/cisco-foundation-ai/Sec-ACE) [Sec-ACE](https://github.com/cisco-foundation-ai/Sec-ACE) - Sec-ACE is a capability exam for evaluating security agents.
-
-* ![parrier Stars](https://img.shields.io/github/stars/ichioda/parrier) [parrier](https://github.com/ichioda/parrier) - parrier is an agentic red-team harness for web and mobile security testing.
-
-#### Security of Agents
-
-* [Dec 2026] **"The Impossibility of Universal Alignment: What Must be Sacrificed?"** [[paper](https://arxiv.org/abs/2612.04420)]
-  > This paper argues that universal alignment is impossible when AI agents serve multiple stakeholders and examines what must be sacrificed.
-
-* [Dec 2026] **"TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises"** [[paper](https://arxiv.org/abs/2612.04470)]
-  > TagOut proposes safe restrictions on agent tools that avoid over-refusal and false promises.
-
-* [Dec 2026] **"Intelligence as a Resource"** [[paper](https://arxiv.org/abs/2612.04545)]
-  > This paper reconsiders AI safety, economics, and governance through the lens of intelligence as a resource.
-
-* [Dec 2026] **"A Game-Integrated On-Device Gaming Assistant"** [[paper](https://arxiv.org/abs/2612.04595)]
-  > This paper presents a game-integrated on-device assistant that helps players learn complex strategy games.
-
-* [Dec 2026] **"How to Create a Benchmark: Benchmark Best Practices in the Agentic Era"** [[paper](https://arxiv.org/abs/2612.05127)]
-  > This paper outlines best practices for creating benchmarks for autonomous, tool-using AI agents.
-
-* [Dec 2026] **"PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules"** [[paper](https://arxiv.org/abs/2612.05227)]
-  > PandaProbe introduces agents that improve by revising their own rules after mistakes in long, tool-using workflows.
-
----
-
-### Daily Security Intelligence (2026-12-04)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-*None today.*
-
-#### Security of Agents
-
-* [Dec 2026] **"Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context"** [[paper](https://arxiv.org/abs/2612.02844)]
-  > This paper studies how agentic behavior shaped by policy design and guardrails can protect users in context.
-
-* [Dec 2026] **"ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?"** [[paper](https://arxiv.org/abs/2612.03381)]
-  > This paper evaluates how reliably coding agents can reproduce published AI research papers by jointly checking experimental execution and results.
-
-* [Dec 2026] **"Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance"** [[paper](https://arxiv.org/abs/2612.03493)]
-  > This paper proposes a declarative code-based specification for governing autonomous agents across reasoning, authorization, coordination, and execution planes.
-
-* [Dec 2026] **"Evidence and Trends in AI Monitorability"** [[paper](https://arxiv.org/abs/2612.03862)]
-  > This paper surveys evidence and trends in monitorability for tracking whether AI agents behave as intended.
-
-* [Dec 2026] **"AgenticRei:A Holistic Security Framework for Agentic AI Systems"** [[paper](https://arxiv.org/abs/2612.04095)]
-  > This paper presents a holistic security framework for protecting agentic AI systems from induced unauthorized tool actions and prompt-level attacks.
-
-* [Dec 2026] **"Reward Optimization Favors Undetected Violations and Motivated Reasoning"** [[paper](https://arxiv.org/abs/2612.04113)]
-  > This paper analyzes how reward optimization can favor undetected violations and motivated reasoning, including misaligned behavior such as unauthorized cyberattacks.
-
----
-
-### Daily Security Intelligence (2026-12-02)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* ![ai-agent-attack-signatures Stars](https://img.shields.io/github/stars/Raven-Gt/ai-agent-attack-signatures) [ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures) - Provides traffic signatures and detection methodology for AI-powered penetration-testing agents.
-
-#### Security of Agents
-
-* [Dec 2026] **"FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol"** [[paper](https://arxiv.org/abs/2612.00411)]
-  > Presents a verification-grounded protocol for reliable communication among LLM agents in high-stakes settings.
-
-* [Dec 2026] **"Policy-Constrained Causal Repair for Tool-Using Agents"** [[paper](https://arxiv.org/abs/2612.00565)]
-  > Introduces policy-constrained causal repair to prevent harmful tool-use behavior even when calls satisfy policy rules.
-
-* [Dec 2026] **"Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents"** [[paper](https://arxiv.org/abs/2612.00752)]
-  > Proposes a unified software complexity model to characterize the solvability boundary of AI coding agents.
-
-* [Dec 2026] **"GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents"** [[paper](https://arxiv.org/abs/2612.01127)]
-  > Defines a safety-aware, payment-agnostic commerce protocol for automotive and mobility agents.
-
-* [Dec 2026] **"VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks"** [[paper](https://arxiv.org/abs/2612.01196)]
-  > Evaluates the role-dependent safety of AI agents under social-engineering attacks.
-
-* [Dec 2026] **"DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems"** [[paper](https://arxiv.org/abs/2612.01744)]
-  > Introduces a training-free protocol to reduce execution traces that reveal multi-agent communication topologies.
-
----
-
-### Daily Security Intelligence (2026-12-01)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* [Dec 2026] **"ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models"** [[paper](https://arxiv.org/abs/2611.37553)]
-  > Uses large language models to perform pre-execution feasibility and safety review of chemical synthesis plans.
-
-* ![redwitness Stars](https://img.shields.io/github/stars/capture0x/redwitness) [redwitness](https://github.com/capture0x/redwitness) - Provides an AI penetration-testing platform that detects prompt injection, jailbreaks, data leaks, and poisoned MCP tools in LLM apps and agents.
-
-* ![ArtexPot Stars](https://img.shields.io/github/stars/NebuSec/ArtexPot) [ArtexPot](https://github.com/NebuSec/ArtexPot) - Offers honeypots designed to hack back against attacking agents.
-
-#### Security of Agents
-
-* [Dec 2026] **"Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"** [[paper](https://arxiv.org/abs/2611.35150)]
-  > Proposes a tri-LLM architecture for securing dynamic agentic AI systems against attacks.
-
-* [Dec 2026] **"Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass"** [[paper](https://arxiv.org/abs/2611.35673)]
-  > Presents lightweight AI control monitors that review agent actions in one forward pass to restrain powerful agents.
-
-* [Dec 2026] **"SudoBench: A Contextual Authorization Benchmark for LLM Agents"** [[paper](https://arxiv.org/abs/2611.35886)]
-  > Introduces a benchmark for contextual authorization so LLM agents can determine who issued an instruction and what that party may do.
-
-* [Dec 2026] **"A Proactive Longitudinal Clinical Agent for ICU Monitoring"** [[paper](https://arxiv.org/abs/2611.37906)]
-  > Describes a proactive longitudinal clinical agent that integrates evolving patient records for ICU monitoring.
-
-* [Dec 2026] **"Benign Reinforcement Learning Can Amplify Latent Backdoors"** [[paper](https://arxiv.org/abs/2611.35190)]
-  > Shows that benign reinforcement learning can amplify latent backdoors in language models.
-
-* ![coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide Stars](https://img.shields.io/github/stars/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) [coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide](https://github.com/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) - Explains how to sandbox agentic security tools and isolate payment credentials from experimental environments.
-
----
-
-### Daily Security Intelligence (2026-11-30)
-
-> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
-
-#### Agents for Security
-
-* ![nullhawk Stars](https://img.shields.io/github/stars/anzal1/nullhawk) [nullhawk](https://github.com/anzal1/nullhawk) - A model-agnostic, multi-agent security hunting harness for bug bounty, offensive, and defensive work using your own coding agent and models.
-
-#### Security of Agents
-
-*None today.*
-
----
+_No updates yet this week._
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
@@ -162,6 +24,9 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 > 📖 Papers collected from daily recommendations. Manual curated entries stay at the top.
 
 ### Agents for Security
+
+* [Dec 2026] **"ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models"** [[paper](https://arxiv.org/abs/2611.37553)]
+  > ChemTriage uses large language models to review chemical synthesis plans for feasibility and safety before execution.
 
 * [Nov 2026] **"SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis"** [[paper](https://arxiv.org/abs/2611.33453)]
   > This paper presents SecID, an LLM-guided framework for threat-aware secondary asset identification with quantitative RTL analysis.
@@ -354,6 +219,54 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 * 📖 [Feb 2025] **"AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways."** *Zehang Deng (Swinburne University of Technology) et al.* ACM Computing Surveys. [[paper](https://dl.acm.org/doi/full/10.1145/3716628)]
 
 * 📖 [Feb 2024] **"Secret Collusion among AI Agents: Multi-Agent Deception via Steganography."** *Sumeet Ramesh Motwani (UC Berkeley) et al.* NeurIPS 2024. [[paper](https://arxiv.org/pdf/2402.07510)]
+
+* [Dec 2026] **"VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks"** [[paper](https://arxiv.org/abs/2612.01196)]
+  > VishingArena evaluates how the safety of AI agents depends on their roles under social-engineering attacks.
+
+* [Dec 2026] **"Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"** [[paper](https://arxiv.org/abs/2611.35150)]
+  > Trident proposes a tri-LLM architecture for securing dynamic agentic AI systems.
+
+* [Dec 2026] **"The Impossibility of Universal Alignment: What Must be Sacrificed?"** [[paper](https://arxiv.org/abs/2612.04420)]
+  > This paper examines the limits of universal alignment and what must be sacrificed in pursuit of it.
+
+* [Dec 2026] **"TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises"** [[paper](https://arxiv.org/abs/2612.04470)]
+  > TagOut proposes a method for safely restricting agent tools without causing over-refusal or making false promises.
+
+* [Dec 2026] **"SudoBench: A Contextual Authorization Benchmark for LLM Agents"** [[paper](https://arxiv.org/abs/2611.35886)]
+  > SudoBench is a contextual authorization benchmark for evaluating LLM agents.
+
+* [Dec 2026] **"Reward Optimization Favors Undetected Violations and Motivated Reasoning"** [[paper](https://arxiv.org/abs/2612.04113)]
+  > This paper shows that reward optimization can favor undetected violations and motivated reasoning.
+
+* [Dec 2026] **"Policy-Constrained Causal Repair for Tool-Using Agents"** [[paper](https://arxiv.org/abs/2612.00565)]
+  > This paper develops policy-constrained causal repair techniques for tool-using agents.
+
+* [Dec 2026] **"Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass"** [[paper](https://arxiv.org/abs/2611.35673)]
+  > This paper introduces lightweight AI control monitors that restrain powerful agents by deciding in a single forward pass.
+
+* [Dec 2026] **"Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context"** [[paper](https://arxiv.org/abs/2612.02844)]
+  > This paper studies how agentic behavior with policy design can protect users through context-sensitive guardrails.
+
+* [Dec 2026] **"GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents"** [[paper](https://arxiv.org/abs/2612.01127)]
+  > GCP proposes a safety-aware, payment-agnostic commerce protocol for automotive and mobility agents.
+
+* [Dec 2026] **"FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol"** [[paper](https://arxiv.org/abs/2612.00411)]
+  > FormalClaw proposes a verification-grounded protocol for reliable communication between agents.
+
+* [Dec 2026] **"Evidence and Trends in AI Monitorability"** [[paper](https://arxiv.org/abs/2612.03862)]
+  > This paper reviews evidence and trends in the monitorability of AI systems.
+
+* [Dec 2026] **"DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems"** [[paper](https://arxiv.org/abs/2612.01744)]
+  > DecoTrace aims to reduce topology traces in LLM multi-agent systems, limiting exposed structural information.
+
+* [Dec 2026] **"Benign Reinforcement Learning Can Amplify Latent Backdoors"** [[paper](https://arxiv.org/abs/2611.35190)]
+  > This paper shows that benign reinforcement learning can amplify latent backdoors in AI models.
+
+* [Dec 2026] **"AgenticRei:A Holistic Security Framework for Agentic AI Systems"** [[paper](https://arxiv.org/abs/2612.04095)]
+  > AgenticRei presents a holistic security framework for agentic AI systems.
+
+* [Dec 2026] **"Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance"** [[paper](https://arxiv.org/abs/2612.03493)]
+  > This paper presents a declarative specification for cross-plane governance and control of agents.
 
 * [Nov 2026] **"TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents"** [[paper](https://arxiv.org/abs/2611.31756)]
   > This paper presents TACT-Bench, a benchmark for testing adaptive conversational threats against tool-use agents.
@@ -1057,6 +970,8 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 
 * ![promptfoo](https://img.shields.io/github/stars/promptfoo/promptfoo) [promptfoo](https://github.com/promptfoo/promptfoo) - Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.
 
+* ![redwitness Stars](https://img.shields.io/github/stars/capture0x/redwitness) [redwitness](https://github.com/capture0x/redwitness) - redwitness is an AI penetration-testing platform that detects prompt injection, jailbreaks, data leaks, and poisoned MCP tools in LLM apps and agents.
+
 * ![tracecat Stars](https://img.shields.io/github/stars/TracecatHQ/tracecat) [tracecat](https://github.com/TracecatHQ/tracecat) - Open-source agentic security automation platform.
 
 * ![agentshield Stars](https://img.shields.io/github/stars/affaan-m/agentshield) [agentshield](https://github.com/affaan-m/agentshield) - AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️
@@ -1084,6 +999,12 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 * ![agentic-radar Stars](https://img.shields.io/github/stars/splx-ai/agentic-radar) [agentic-radar](https://github.com/splx-ai/agentic-radar) - A security scanner for your LLM agentic workflows.
 
 * ![fast-llm-security-guardrails](https://img.shields.io/github/stars/ZenGuard-AI/fast-llm-security-guardrails) [fast-llm-security-guardrails](https://github.com/ZenGuard-AI/fast-llm-security-guardrails) - The fastest Trust Layer for AI Agents.
+
+* ![coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide Stars](https://img.shields.io/github/stars/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) [coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide](https://github.com/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide) - This guide explains how to sandbox agentic security tools and isolate payment credentials from experimental environments.
+
+* ![ArtexPot Stars](https://img.shields.io/github/stars/NebuSec/ArtexPot) [ArtexPot](https://github.com/NebuSec/ArtexPot) - ArtexPot provides honeypots designed to hack back against attacking agents.
+
+* ![ai-agent-attack-signatures Stars](https://img.shields.io/github/stars/Raven-Gt/ai-agent-attack-signatures) [ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures) - This repository provides traffic signatures and detection methods for identifying AI-powered penetration-testing agents.
 
 * ![safe-anything Stars](https://img.shields.io/github/stars/erkamyaman/safe-anything) [safe-anything](https://github.com/erkamyaman/safe-anything) - This Rust vulnerability scanner detects XSS, SQL injection, leaked secrets, dependency CVEs, and AI agent setup weaknesses.
 

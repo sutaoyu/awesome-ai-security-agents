@@ -190,6 +190,15 @@
       "first_seen": "2026-09-30"
     },
     {
+      "id": "arxiv:2611.37553",
+      "name": "ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models",
+      "url": "https://arxiv.org/abs/2611.37553",
+      "description": "ChemTriage uses large language models to review chemical synthesis plans for feasibility and safety before execution.",
+      "category": "agents_for_security",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2606.08168",
       "name": "Closing the Sim-to-Real Gap: An Evaluation Framework for Autonomous Cyber Defense Configuration of Commercial EDR",
       "url": "https://arxiv.org/abs/2606.08168",
@@ -667,6 +676,15 @@
       "first_seen": "2026-10-21"
     },
     {
+      "id": "arxiv:2612.03493",
+      "name": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "url": "https://arxiv.org/abs/2612.03493",
+      "description": "This paper presents a declarative specification for cross-plane governance and control of agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2607.05120",
       "name": "Agent Data Injection Attacks are Realistic Threats to AI Agents",
       "url": "https://arxiv.org/abs/2607.05120",
@@ -746,6 +764,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-10-26"
+    },
+    {
+      "id": "arxiv:2612.04095",
+      "name": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.04095",
+      "description": "AgenticRei presents a holistic security framework for agentic AI systems.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2610.31404",
@@ -881,6 +908,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-11-21"
+    },
+    {
+      "id": "arxiv:2611.35190",
+      "name": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+      "url": "https://arxiv.org/abs/2611.35190",
+      "description": "This paper shows that benign reinforcement learning can amplify latent backdoors in AI models.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2606.26406",
@@ -1144,6 +1180,15 @@
       "first_seen": "2026-09-25"
     },
     {
+      "id": "arxiv:2612.01744",
+      "name": "DecoTrace: Reducing Topology Traces in LLM Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.01744",
+      "description": "DecoTrace aims to reduce topology traces in LLM multi-agent systems, limiting exposed structural information.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2605.28104",
       "name": "Defending LLM-based Multi-Agent Systems Against Cooperative Attacks with Sentence-Level Rectification",
       "url": "https://arxiv.org/abs/2605.28104",
@@ -1288,6 +1333,15 @@
       "first_seen": "2026-10-23"
     },
     {
+      "id": "arxiv:2612.03862",
+      "name": "Evidence and Trends in AI Monitorability",
+      "url": "https://arxiv.org/abs/2612.03862",
+      "description": "This paper reviews evidence and trends in the monitorability of AI systems.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2611.22583",
       "name": "Evolution Under Fire: Evolving Agent Safety Harnesses with Adaptive Injection Stressors",
       "url": "https://arxiv.org/abs/2611.22583",
@@ -1360,6 +1414,15 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "arxiv:2612.00411",
+      "name": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+      "url": "https://arxiv.org/abs/2612.00411",
+      "description": "FormalClaw proposes a verification-grounded protocol for reliable communication between agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2611.13960",
       "name": "From Attack Surface to Defense Architecture: Compositional Security for Agentic Coding Harnesses",
       "url": "https://arxiv.org/abs/2611.13960",
@@ -1396,6 +1459,15 @@
       "first_seen": "2026-06-04"
     },
     {
+      "id": "arxiv:2612.01127",
+      "name": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents",
+      "url": "https://arxiv.org/abs/2612.01127",
+      "description": "GCP proposes a safety-aware, payment-agnostic commerce protocol for automotive and mobility agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2606.09935",
       "name": "GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines",
       "url": "https://arxiv.org/abs/2606.09935",
@@ -1403,6 +1475,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-06-10"
+    },
+    {
+      "id": "arxiv:2612.02844",
+      "name": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+      "url": "https://arxiv.org/abs/2612.02844",
+      "description": "This paper studies how agentic behavior with policy design can protect users through context-sensitive guardrails.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2607.02376",
@@ -1574,6 +1655,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-10-16"
+    },
+    {
+      "id": "arxiv:2611.35673",
+      "name": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+      "url": "https://arxiv.org/abs/2611.35673",
+      "description": "This paper introduces lightweight AI control monitors that restrain powerful agents by deciding in a single forward pass.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2610.36108",
@@ -1819,6 +1909,15 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "arxiv:2612.00565",
+      "name": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.00565",
+      "description": "This paper develops policy-constrained causal repair techniques for tool-using agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2605.27117",
       "name": "Position: AI Safety Requires Effective Controllability",
       "url": "https://arxiv.org/abs/2605.27117",
@@ -1952,6 +2051,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-10-02"
+    },
+    {
+      "id": "arxiv:2612.04113",
+      "name": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+      "url": "https://arxiv.org/abs/2612.04113",
+      "description": "This paper shows that reward optimization can favor undetected violations and motivated reasoning.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2609.21470",
@@ -2341,6 +2449,15 @@
       "first_seen": "2026-09-09"
     },
     {
+      "id": "arxiv:2611.35886",
+      "name": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35886",
+      "description": "SudoBench is a contextual authorization benchmark for evaluating LLM agents.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2611.31756",
       "name": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
       "url": "https://arxiv.org/abs/2611.31756",
@@ -2348,6 +2465,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "arxiv:2612.04470",
+      "name": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "description": "TagOut proposes a method for safely restricting agent tools without causing over-refusal or making false promises.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2611.10411",
@@ -2384,6 +2510,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "arxiv:2612.04420",
+      "name": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "description": "This paper examines the limits of universal alignment and what must be sacrificed in pursuit of it.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2609.22818",
@@ -2467,6 +2602,15 @@
       "first_seen": "2026-10-14"
     },
     {
+      "id": "arxiv:2611.35150",
+      "name": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "description": "Trident proposes a tri-LLM architecture for securing dynamic agentic AI systems.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "arxiv:2607.18485",
       "name": "Trusted Credentials, Untrusted Behavior: Benchmarking LLM-Agent Security in High-Performance Computing",
       "url": "https://arxiv.org/abs/2607.18485",
@@ -2510,6 +2654,15 @@
       "category": "security_of_agents",
       "type": "paper",
       "first_seen": "2026-08-24"
+    },
+    {
+      "id": "arxiv:2612.01196",
+      "name": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+      "url": "https://arxiv.org/abs/2612.01196",
+      "description": "VishingArena evaluates how the safety of AI agents depends on their roles under social-engineering attacks.",
+      "category": "security_of_agents",
+      "type": "paper",
+      "first_seen": "2026-12-06"
     },
     {
       "id": "arxiv:2610.05637",
@@ -2699,6 +2852,16 @@
       "stars": 16548
     },
     {
+      "id": "github:capture0x/redwitness",
+      "name": "redwitness",
+      "url": "https://github.com/capture0x/redwitness",
+      "description": "redwitness is an AI penetration-testing platform that detects prompt injection, jailbreaks, data leaks, and poisoned MCP tools in LLM apps and agents.",
+      "category": "agents_for_security",
+      "type": "project",
+      "first_seen": "2026-12-06",
+      "stars": 148
+    },
+    {
       "id": "github:shep-ai/shep",
       "name": "shep",
       "url": "https://github.com/shep-ai/shep",
@@ -2769,6 +2932,26 @@
       "stars": 121
     },
     {
+      "id": "github:raven-gt/ai-agent-attack-signatures",
+      "name": "ai-agent-attack-signatures",
+      "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
+      "description": "This repository provides traffic signatures and detection methods for identifying AI-powered penetration-testing agents.",
+      "category": "security_of_agents",
+      "type": "project",
+      "first_seen": "2026-12-06",
+      "stars": 54
+    },
+    {
+      "id": "github:nebusec/artexpot",
+      "name": "ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "ArtexPot provides honeypots designed to hack back against attacking agents.",
+      "category": "security_of_agents",
+      "type": "project",
+      "first_seen": "2026-12-06",
+      "stars": 955
+    },
+    {
       "id": "github:kagnlp/awesome-agentic-security",
       "name": "Awesome-Agentic-Security",
       "url": "https://github.com/kagnlp/Awesome-Agentic-Security",
@@ -2787,6 +2970,16 @@
       "type": "project",
       "first_seen": "2026-09-04",
       "stars": 61
+    },
+    {
+      "id": "github:jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide",
+      "name": "coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide",
+      "url": "https://github.com/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide",
+      "description": "This guide explains how to sandbox agentic security tools and isolate payment credentials from experimental environments.",
+      "category": "security_of_agents",
+      "type": "project",
+      "first_seen": "2026-12-06",
+      "stars": 59
     },
     {
       "id": "github:fu351/doberman-core",
@@ -2839,5 +3032,5 @@
       "stars": 140
     }
   ],
-  "last_rollup_week": "2026-W48"
+  "last_rollup_week": "2026-W49"
 }
