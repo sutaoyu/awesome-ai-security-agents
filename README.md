@@ -15,7 +15,35 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-_No updates yet this week._
+### Daily Security Intelligence (2026-12-08)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World"** [[paper](https://arxiv.org/abs/2612.06370)]
+  > Benchmarks AI agents' real-world capabilities in reverse-engineering black-box applications for cybersecurity tasks.
+
+* ![dsh-safe-anything Stars](https://img.shields.io/github/stars/Fanqi89/dsh-safe-anything) [dsh-safe-anything](https://github.com/Fanqi89/dsh-safe-anything) - Provides DeepSeek Harness MCP tools that scan code, secrets, configurations, dependencies, and unsafe AI agent setups for security issues.
+
+#### Security of Agents
+
+* [Dec 2026] **"Why Personalized LLM Agents Fail at Implicit Preference Updates"** [[paper](https://arxiv.org/abs/2612.06323)]
+  > Examines why personalized LLM agents fail to update implicit user preferences as circumstances evolve.
+
+* [Dec 2026] **"Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals"** [[paper](https://arxiv.org/abs/2612.06954)]
+  > Evaluates whether LLM agents can recognize and adapt to vulnerability-related signals in user interactions.
+
+* [Dec 2026] **"MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"** [[paper](https://arxiv.org/abs/2612.07271)]
+  > Benchmarks the safety and compliance of mobile-use agents operating smartphones through graphical interfaces.
+
+* [Dec 2026] **"How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones"** [[paper](https://arxiv.org/abs/2612.07644)]
+  > Proposes a controlled evaluation protocol for measuring usable scientific knowledge that zero-shot LLM agents bring to tropical cyclone workflows.
+
+* [Dec 2026] **"Agent One Technical Report"** [[paper](https://arxiv.org/abs/2612.07771)]
+  > Introduces an AI-native medical imaging platform integrating PACS, RIS, and a DICOM viewer for radiology workflows.
+
+---
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
