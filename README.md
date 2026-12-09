@@ -1068,6 +1068,8 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 
 * ![safe-anything Stars](https://img.shields.io/github/stars/erkamyaman/safe-anything) [safe-anything](https://github.com/erkamyaman/safe-anything) - This Rust vulnerability scanner detects XSS, SQL injection, leaked secrets, dependency CVEs, and AI agent setup weaknesses.
 
+* ![YPipe Stars](https://img.shields.io/github/stars/iunera/ypipe) [YPipe](https://github.com/iunera/ypipe) - Self-hosted KnowledgePipe Context and MCP platform with deterministic PII/secret redaction and multi-tenant isolation.
+
 * ![agentic-attack-detections Stars](https://img.shields.io/github/stars/ThreatDefence/agentic-attack-detections) [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) - This repository provides detection rules and indicators of compromise for AI agent attack frameworks across multiple security platforms.
 
 * ![agent-security Stars](https://img.shields.io/github/stars/solongate/agent-security) [agent-security](https://github.com/solongate/agent-security) - Local-first security gateway for AI coding agents, enforcing tool-call policies, detecting secrets, and auditing actions on-device.
