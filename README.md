@@ -15,6 +15,38 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-09)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security"** [[paper](https://arxiv.org/abs/2612.08363)]
+  > Develops threshold-able hybrid search over metadata and text for agentic memory stores used in security applications.
+
+* [Dec 2026] **"AI Versus Hackers in Sustained Offensive Cyber Engagements"** [[paper](https://arxiv.org/abs/2612.08464)]
+  > Examines how LLMs are reshaping sustained offensive cyber engagements between AI systems and hackers.
+
+#### Security of Agents
+
+* [Dec 2026] **"State Tokens for Learning Agents: Steering Values After Training"** [[paper](https://arxiv.org/abs/2612.08012)]
+  > Proposes state tokens that steer a trained learning agent's epistemic and evaluative values after training.
+
+* [Dec 2026] **"From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method"** [[paper](https://arxiv.org/abs/2612.08332)]
+  > Presents a deployed policy-decision layer and guardrail calibration method for translating AI safety and security signals into enterprise agent actions.
+
+* [Dec 2026] **"Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses"** [[paper](https://arxiv.org/abs/2612.08369)]
+  > Argues that gate presence alone is not a safety invariant and proposes semantic floors for self-editing agent harnesses.
+
+* [Dec 2026] **"BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation"** [[paper](https://arxiv.org/abs/2612.08466)]
+  > Studies backdoor attacks that manipulate environment interfaces to compromise skill-policy co-evolving LLM agents.
+
+* ![claude-jailbreak Stars](https://img.shields.io/github/stars/superstresser/claude-jailbreak) [claude-jailbreak](https://github.com/superstresser/claude-jailbreak) - Provides an educational guide to Claude, agent skills, jailbreaks, prompt injection, LLM security, and safer AI use.
+
+* ![firebreak Stars](https://img.shields.io/github/stars/Artem-Kornilov-pro/firebreak) [firebreak](https://github.com/Artem-Kornilov-pro/firebreak) - Offers a prompt-injection firewall that scans user inputs and tool outputs before LLM agents process them.
+
+---
+
 ### Daily Security Intelligence (2026-12-08)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
