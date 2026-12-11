@@ -15,6 +15,36 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-11)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![apts-conformance Stars](https://img.shields.io/github/stars/vladimirrott/apts-conformance) [apts-conformance](https://github.com/vladimirrott/apts-conformance) - This project provides executable conformance tests for assessing AI pentest agents against the OWASP Autonomous Penetration Testing Standard.
+
+#### Security of Agents
+
+* [Dec 2026] **"Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty"** [[paper](https://arxiv.org/abs/2612.15896)]
+  > This paper studies evidential aggregation to prevent debate collapse in multi-agent debate under epistemic uncertainty.
+
+* [Dec 2026] **"When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents"** [[paper](https://arxiv.org/abs/2612.16477)]
+  > This paper analyzes failure semantics and the limits of pre-tool mediation gates used to secure AI agent tool calls.
+
+* [Dec 2026] **"Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection"** [[paper](https://arxiv.org/abs/2612.15592)]
+  > This paper proposes sink-scoped control and recovery for tool-using LLM agents facing indirect prompt injection.
+
+* [Dec 2026] **"What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security"** [[paper](https://arxiv.org/abs/2612.15715)]
+  > This paper examines provenance and relevance gaps in browser-agent security.
+
+* [Dec 2026] **"CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?"** [[paper](https://arxiv.org/abs/2612.16375)]
+  > This benchmark evaluates whether AI front-desk agents remain safe and private with Hinglish-speaking patients.
+
+* [Dec 2026] **"SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance"** [[paper](https://arxiv.org/abs/2612.16546)]
+  > This SoK examines Shadow IT and Shadow AI risks and argues for execution-path assurance over artefact-centred governance.
+
+---
+
 ### Daily Security Intelligence (2026-12-10)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
