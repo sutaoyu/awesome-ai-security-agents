@@ -15,6 +15,22 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-13)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![Plumb Stars](https://img.shields.io/github/stars/Exploit-Garbage/Plumb) [Plumb](https://github.com/Exploit-Garbage/Plumb) - An autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software with live RCE verification and full reasoning traces.
+
+* ![bug-bounty-platform Stars](https://img.shields.io/github/stars/AlexHash847/bug-bounty-platform) [bug-bounty-platform](https://github.com/AlexHash847/bug-bounty-platform) - An AI bug bounty automation platform with nine agents, a scope controller, and per-agent models for recon and vulnerability research.
+
+#### Security of Agents
+
+*None today.*
+
+---
+
 ### Daily Security Intelligence (2026-12-11)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
