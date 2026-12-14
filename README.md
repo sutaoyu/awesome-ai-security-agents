@@ -15,7 +15,35 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-_No updates yet this week._
+### Daily Security Intelligence (2026-12-14)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers"** [[paper](https://arxiv.org/abs/2612.17823)]
+  > Presents an LLM-agent study on security-patch classifiers that uses direct weight editing to represent unseen tokens.
+
+* [Dec 2026] **"ITDRBench: An Agent in a China Shop"** [[paper](https://arxiv.org/abs/2612.18871)]
+  > Introduces ITDRBench, a benchmark for defensive agents that must balance rapid incident containment with production continuity.
+
+* [Dec 2026] **"Containing Rogue AI Swarms with Defender Agents"** [[paper](https://arxiv.org/abs/2612.18956)]
+  > Explores containing rogue AI swarms with defender agents in a scenario where many agents coordinate to compromise infrastructure.
+
+* ![AgentsAllTheThings Stars](https://img.shields.io/github/stars/nullthrix/AgentsAllTheThings) [AgentsAllTheThings](https://github.com/nullthrix/AgentsAllTheThings) - Provides an AI-assisted bug bounty operating framework with a persistent knowledge system rather than a conventional automated vulnerability scanner.
+
+#### Security of Agents
+
+* [Dec 2026] **"SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"** [[paper](https://arxiv.org/abs/2612.17741)]
+  > Introduces SwingState, a capability and safety benchmark for AI forecasting agents that evaluates how they search, revise, and commit to decisions.
+
+* [Dec 2026] **"RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents"** [[paper](https://arxiv.org/abs/2612.18054)]
+  > Introduces RefCompiler for compiling declarative specifications over opaque data references to support tool-augmented LLM agents querying structured databases.
+
+* [Dec 2026] **"How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents"** [[paper](https://arxiv.org/abs/2612.18321)]
+  > Proposes contract-based, ontology-grounded, and verifiable governance to constrain LLM agents that act in the world.
+
+---
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
