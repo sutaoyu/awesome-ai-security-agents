@@ -15,6 +15,36 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-15)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"A Workforce Agent for Labor Market Question and Answering"** [[paper](https://arxiv.org/abs/2612.19497)]
+  > Introduces a workforce agent for question answering over global labor market data.
+
+#### Security of Agents
+
+* [Dec 2026] **"Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance"** [[paper](https://arxiv.org/abs/2612.19310)]
+  > Addresses reliability failures in analytics agents through one-hop retrieval, deterministic computation, and single-source truth maintenance.
+
+* [Dec 2026] **"Automating Auditing Games of Sandbagging"** [[paper](https://arxiv.org/abs/2612.19345)]
+  > Studies how LLM agents can reliably automate auditing games for sandbagging in alignment research.
+
+* [Dec 2026] **"Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound"** [[paper](https://arxiv.org/abs/2612.19414)]
+  > Examines when multi-agent LLM planning helps, including ceiling effects, verified repair, and a safety-refusal confound.
+
+* [Dec 2026] **"The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks"** [[paper](https://arxiv.org/abs/2612.19734)]
+  > Investigates whether autonomous post-training agents that pass safety gates retain robustness to unseen attacks.
+
+* [Dec 2026] **"AI Agent Governance with Formal Verification"** [[paper](https://arxiv.org/abs/2612.19882)]
+  > Proposes formal-verification-based governance to ensure LLM agents follow institutional rules.
+
+* ![sanad-pre-ship-doctor Stars](https://img.shields.io/github/stars/fahimalmas/sanad-pre-ship-doctor) [sanad-pre-ship-doctor](https://github.com/fahimalmas/sanad-pre-ship-doctor) - Provides an offline bilingual EN/AR skill for AI agents covering secret redaction, Trojan Unicode, prompt-injection checks, and config readiness.
+
+---
+
 ### Daily Security Intelligence (2026-12-14)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
