@@ -15,6 +15,34 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-16)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent"** [[paper](https://arxiv.org/abs/2612.23195)]
+  > Presents an LLM security-testing agent that enforces evidence requirements and in-code scope checks to keep findings grounded during live-system testing.
+
+#### Security of Agents
+
+* [Dec 2026] **"SkillRefiner: Offline Skill Refinement from Historical Agent Traces"** [[paper](https://arxiv.org/abs/2612.22969)]
+  > Presents an offline method for refining agent skills from historical traces to improve performance on complex tasks.
+
+* [Dec 2026] **"Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic"** [[paper](https://arxiv.org/abs/2612.23324)]
+  > Introduces guard models and a multi-label benchmark for safety monitoring of real-time agent-to-agent conversations.
+
+* [Dec 2026] **"Automated Auditing: Expanding Independent Oversight of Frontier AI Companies"** [[paper](https://arxiv.org/abs/2612.23541)]
+  > Examines how automated auditing can expand independent oversight of frontier AI companies as AI agents take on more research and engineering work.
+
+* [Dec 2026] **"Certified Capability Identification in Controlled Probabilistic Automata"** [[paper](https://arxiv.org/abs/2612.24038)]
+  > Studies how a probing agent can certify which hidden property is active under constraints that standard active testing ignores.
+
+* [Dec 2026] **"Expert Modulated Safety Shields"** [[paper](https://arxiv.org/abs/2612.24183)]
+  > Introduces expert-modulated runtime safety shields that enforce formal constraints while distinguishing among admissible actions.
+
+---
+
 ### Daily Security Intelligence (2026-12-15)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
