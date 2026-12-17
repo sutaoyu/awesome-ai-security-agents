@@ -15,6 +15,34 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-18)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Learning Latent Specifications from Structural Peers"** [[paper](https://arxiv.org/abs/2612.25449)]
+  > This paper proposes learning latent specifications from structural peers to support software correctness validation when complete specifications are unavailable.
+
+* [Dec 2026] **"Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure"** [[paper](https://arxiv.org/abs/2612.26213)]
+  > This paper introduces Digital World Models that learn cloud infrastructure physics to provide foresight and reduce downtime.
+
+#### Security of Agents
+
+* [Dec 2026] **"Model Specializer: An Agentic System to Democratize LLM Fine-Tuning"** [[paper](https://arxiv.org/abs/2612.25603)]
+  > This paper introduces an agentic system that simplifies LLM fine-tuning for specialized high-stakes domains.
+
+* [Dec 2026] **"FEAL: The First Exam for Agentic Laboratories"** [[paper](https://arxiv.org/abs/2612.25628)]
+  > This paper presents FEAL, a benchmark exam for evaluating AI agents that operate laboratory equipment.
+
+* [Dec 2026] **"NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses"** [[paper](https://arxiv.org/abs/2612.25663)]
+  > This paper studies multi-objective recursive self-improvement for optimizing LLM agent harnesses.
+
+* [Dec 2026] **"Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents"** [[paper](https://arxiv.org/abs/2612.25837)]
+  > This paper benchmarks and advances physical reasoning in LLMs by using agents to interact with objects.
+
+---
+
 ### Daily Security Intelligence (2026-12-16)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
