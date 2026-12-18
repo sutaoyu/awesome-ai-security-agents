@@ -15,6 +15,38 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-19)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Discovering Open Source Software for Social Good with LLM Agents: A Curated Dataset"** [[paper](https://arxiv.org/abs/2612.27548)]
+  > Provides a curated dataset for discovering open-source software for social good with LLM agents.
+
+* [Dec 2026] **"Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems"** [[paper](https://arxiv.org/abs/2612.27806)]
+  > Introduces a large-scale observability benchmark for fault diagnosis in agentic cloud systems.
+
+* [Dec 2026] **"IT-RAP: Image Transformation-Robust Adversarial Perturbation for Deepfake Defense Through Reinforcement Learning"** [[paper](https://arxiv.org/abs/2612.28184)]
+  > Proposes an RL-based adversarial perturbation method that defends against deepfakes while resisting image transformations.
+
+* ![web-vuln-skills Stars](https://img.shields.io/github/stars/DsokeyyV/web-vuln-skills) [web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills) - Collects web exploitation references and AI-agent skill files covering vulnerability classes, bypasses, and payloads for authorized testing.
+
+#### Security of Agents
+
+* [Dec 2026] **"NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents"** [[paper](https://arxiv.org/abs/2612.27884)]
+  > Presents a unified guardrail that enforces content-safety and action-risk constraints for mobile GUI agents.
+
+* [Dec 2026] **"Hidden Malicious Behaviors in Intent-to-Transaction Agents"** [[paper](https://arxiv.org/abs/2612.28362)]
+  > Analyzes hidden malicious behaviors in agents that convert natural-language instructions into on-chain transactions.
+
+* [Dec 2026] **"Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce"** [[paper](https://arxiv.org/abs/2612.27733)]
+  > Studies unauthorized consumption of non-cash entitlements by shopping agents in agentic commerce.
+
+* ![chicane Stars](https://img.shields.io/github/stars/manifold-security/chicane) [chicane](https://github.com/manifold-security/chicane) - Provides an open-source deception proxy that diverts autonomous AI attackers into fake credentials, decoy APIs, and simulated writes.
+
+---
+
 ### Daily Security Intelligence (2026-12-18)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
