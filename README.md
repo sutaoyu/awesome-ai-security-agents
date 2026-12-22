@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-22)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports"** [[paper](https://arxiv.org/abs/2612.30330)]
+  > Introduces an agent-driven approach for monitoring patient-safety events by detecting pathological fractures in paediatric radiology reports.
+
+* [Dec 2026] **"CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection"** [[paper](https://arxiv.org/abs/2612.30658)]
+  > Presents a human-in-the-loop multi-agent system for selecting combination-therapy partners using evidence on efficacy, safety, feasibility, and patient suitability.
+
+* ![osm Stars](https://img.shields.io/github/stars/Limbo0x01/osm) [osm](https://github.com/Limbo0x01/osm) - A terminal AI agent for bug bounty, pentesting, and CTF tasks with sandboxed commands and support for local or API models.
+
+#### Security of Agents
+
+* [Dec 2026] **"NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use"** [[paper](https://arxiv.org/abs/2612.29645)]
+  > Presents a secure and scalable computer-use agent that operates a machine through graphical interfaces, browsers, and shells.
+
+* [Dec 2026] **"Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment"** [[paper](https://arxiv.org/abs/2612.29823)]
+  > Proposes a neurosymbolic operations methodology for safely designing, developing, and deploying agentic AI in industry.
+
+* [Dec 2026] **"Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents"** [[paper](https://arxiv.org/abs/2612.29911)]
+  > Compiles natural-language governance policies into executable enforcement systems to keep AI agents within organizational, safety, privacy, and operational constraints.
+
+* [Dec 2026] **"Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection"** [[paper](https://arxiv.org/abs/2612.29963)]
+  > Shows how compositional environment injection can jailbreak LVLM-based embodied agents.
+
+* ![agentflick Stars](https://img.shields.io/github/stars/AgentFlick/agentflick) [agentflick](https://github.com/AgentFlick/agentflick) - A network shield for AI agents that uses a relay, gate, and sensor to limit data leaks caused by prompt injection without decrypting TLS by default.
+
+* ![mir4ge-nginx Stars](https://img.shields.io/github/stars/b44x/mir4ge-nginx) [mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - An nginx module that sets honeypot traps for web scanners and AI pentest agents using decoy files, burst detection, payload signatures, and tarpit bans.
+
+---
+
 ### Daily Security Intelligence (2026-12-19)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
