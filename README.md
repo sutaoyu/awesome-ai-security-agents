@@ -15,6 +15,38 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-23)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![decepticon Stars](https://img.shields.io/github/stars/biomklfasery/decepticon) [decepticon](https://github.com/biomklfasery/decepticon) - Presents an autonomous AI red-team agent that orchestrates the full pentest workflow with planning, recon, verification, and an evidence chain.
+
+#### Security of Agents
+
+* [Dec 2026] **"Prompt Injection That Survives Recovery in LLM Agents"** [[paper](https://arxiv.org/abs/2612.31782)]
+  > Analyzes prompt injection attacks that persist even after LLM agents attempt recovery, highlighting limits of conversation-clearing defenses.
+
+* [Dec 2026] **"Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"** [[paper](https://arxiv.org/abs/2612.31967)]
+  > Examines how autonomous agents can form self-evolving organizations to achieve large-scale collaboration and breakthroughs.
+
+* [Dec 2026] **"Causality-Guided Proactive Research Agents for Personalized Medication Recommendation"** [[paper](https://arxiv.org/abs/2612.32030)]
+  > Develops causality-guided proactive research agents to improve safe, personalized medication recommendation from electronic health records.
+
+* [Dec 2026] **"Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization"** [[paper](https://arxiv.org/abs/2612.33814)]
+  > Argues that AI-phone agents require intent-bound authorization so an approved tap does not exceed the user's intended task.
+
+* [Dec 2026] **"Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives"** [[paper](https://arxiv.org/abs/2612.33857)]
+  > Extends growth-versus-existential-risk analysis to AI delegation, identifying inference failures, communication gaps, and competitive incentives as misalignment sources.
+
+* [Dec 2026] **"Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves"** [[paper](https://arxiv.org/abs/2612.33934)]
+  > Identifies self-reinforcing safety failures in tool-using LLM agents where models confirm their own unsafe actions without adversarial inputs.
+
+* ![claude-jailbreak Stars](https://img.shields.io/github/stars/valvo2999/claude-jailbreak) [claude-jailbreak](https://github.com/valvo2999/claude-jailbreak) - Provides an educational guide to Claude, agent skills, jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
+
+---
+
 ### Daily Security Intelligence (2026-12-22)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
