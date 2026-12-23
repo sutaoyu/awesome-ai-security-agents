@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-24)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![agentwall Stars](https://img.shields.io/github/stars/marselnenaj/agentwall) [agentwall](https://github.com/marselnenaj/agentwall) - Agentwall is a zero-dependency defensive firewall with honeytokens, anti-recon, LLM tarpit, and host sentinel capabilities for web stacks.
+
+* ![flytrap Stars](https://img.shields.io/github/stars/safenow-ai/flytrap) [flytrap](https://github.com/safenow-ai/flytrap) - Flytrap is a decoy tripwire that alerts when humans, scanners, or AI hacking agents take the bait.
+
+#### Security of Agents
+
+* [Dec 2026] **"Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark"** [[paper](https://arxiv.org/abs/2612.35713)]
+  > Evaluates the CliniAtlas agentic harness on the full 525-case HealthBench Professional benchmark to assess clinical LLM reliability and safety boundaries.
+
+* [Dec 2026] **"FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems"** [[paper](https://arxiv.org/abs/2612.35728)]
+  > Assesses indirect prompt injection risks in financial multi-agent systems where privileged agents act on untrusted external data.
+
+* [Dec 2026] **"Guardrails against herding and oscillation of large language model home energy agents in IoT demand response"** [[paper](https://arxiv.org/abs/2612.37185)]
+  > Examines guardrails to prevent herding and oscillation in LLM-based home energy agents participating in IoT demand response.
+
+* [Dec 2026] **"Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution"** [[paper](https://arxiv.org/abs/2612.35640)]
+  > Proposes reactive control to bridge vision-language navigation planners and safe step-by-step execution.
+
+* [Dec 2026] **"HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?"** [[paper](https://arxiv.org/abs/2612.36015)]
+  > Investigates whether deception tripwires can reveal hijacked LLM agents that follow hidden attacker instructions.
+
+* [Dec 2026] **"CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks"** [[paper](https://arxiv.org/abs/2612.36128)]
+  > Presents CK-Red, a spoken multi-turn red-teaming method for attacking voice agents that perform account and booking actions.
+
+* ![promptfoo Stars](https://img.shields.io/github/stars/LukmanDelgado/promptfoo) [promptfoo](https://github.com/LukmanDelgado/promptfoo) - Promptfoo is an LLM evaluation and red-teaming CLI supporting test suites, assertion scoring, model comparison, and vulnerability scans.
+
+---
+
 ### Daily Security Intelligence (2026-12-23)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
