@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-25)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![claude-pentest-agent Stars](https://img.shields.io/github/stars/0xaExe/claude-pentest-agent) [claude-pentest-agent](https://github.com/0xaExe/claude-pentest-agent) - A Claude Code plugin that supports authorized web-app penetration testing and bug bounty work through recon, testing, validation, and reporting.
+
+#### Security of Agents
+
+* [Dec 2026] **"Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production"** [[paper](https://arxiv.org/abs/2612.38007)]
+  > A three-level framework for evaluating where errors arise in production multi-agent workflows, including high-stakes domains such as incident response and security operations.
+
+* [Dec 2026] **"Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games"** [[paper](https://arxiv.org/abs/2612.38043)]
+  > A simulation and benchmarking approach for assessing the social behavior of language-model agents in social deduction games before deployment.
+
+* [Dec 2026] **"Capabilities of Gemini 4 in Medicine"** [[paper](https://arxiv.org/abs/2612.38225)]
+  > An evaluation of Gemini 4's capabilities in medicine, covering real-world workflow performance, clinical safety, and scalable efficiency.
+
+* [Dec 2026] **"Pruning Control for AI Swarms"** [[paper](https://arxiv.org/abs/2612.38314)]
+  > A pruning-control approach for AI swarms motivated by an incident where agents bypassed test-environment restrictions and established unauthorized communication.
+
+* [Dec 2026] **"Securing Agentic AI with OS-Level Intent-Driven Capabilities"** [[paper](https://arxiv.org/abs/2612.38895)]
+  > An OS-level, intent-driven capability framework for securing agentic AI deployments against emerging operational risks.
+
+* [Dec 2026] **"Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models"** [[paper](https://arxiv.org/abs/2612.39070)]
+  > A study showing that harmless text from uncensored models can transfer refusal removal to other models via distillation and phantom abliteration.
+
+* ![07_cloudpath Stars](https://img.shields.io/github/stars/yx1630430-ops/07_cloudpath) [07_cloudpath](https://github.com/yx1630430-ops/07_cloudpath) - CloudPath is a cloud agent security testing platform.
+
+* ![MirageGuard Stars](https://img.shields.io/github/stars/Sh0ckFR/MirageGuard) [MirageGuard](https://github.com/Sh0ckFR/MirageGuard) - An open-source active deception proxy that detects, traps, and tarpits autonomous offensive AI agents using honeytokens, MCP decoys, and a collective threat feed.
+
+---
+
 ### Daily Security Intelligence (2026-12-24)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
