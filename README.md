@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-26)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Safe Automated Research"** [[paper](https://arxiv.org/abs/2612.39815)]
+  > Thesis on automating alignment research with AI systems to keep pace with increasingly capable models.
+
+* ![halyard Stars](https://img.shields.io/github/stars/s4yhii/halyard) [halyard](https://github.com/s4yhii/halyard) - Deliberately vulnerable payroll/HR SaaS benchmark with 74 planted vulnerabilities and per-run reseeding for offensive security agents and harnesses.
+
+#### Security of Agents
+
+* [Dec 2026] **"Improving Attacks on Agents with Adversarial Decision Support"** [[paper](https://arxiv.org/abs/2612.40277)]
+  > Studies how adversarial decision support can strengthen attacks used to evaluate the security of LLM-powered agents.
+
+* [Dec 2026] **"From Security to Safety: Towards Non-Adversarial Risks of AI Agents"** [[paper](https://arxiv.org/abs/2612.40619)]
+  > Argues that safe AI agent deployment requires addressing non-adversarial safety risks beyond traditional security threats.
+
+* [Dec 2026] **"Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory"** [[paper](https://arxiv.org/abs/2612.40629)]
+  > Proposes guarding LLM agent tool calls against poisoned, tampered, or stale long-term memories.
+
+* [Dec 2026] **"Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents"** [[paper](https://arxiv.org/abs/2612.40789)]
+  > Shows how query rewriting amplifies knowledge extraction attacks against retrieval-augmented generative agents.
+
+* [Dec 2026] **"How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents"** [[paper](https://arxiv.org/abs/2612.40874)]
+  > Explores using KVM-based computer-use agents to make existing laboratory instruments self-driving for closed-loop experimentation.
+
+* ![clewless Stars](https://img.shields.io/github/stars/Escape-Technologies/clewless) [clewless](https://github.com/Escape-Technologies/clewless) - Open-source deception layer that diverts autonomous pentest agents toward a decoy version of an application that does not exist.
+
+* ![cantic-maze Stars](https://img.shields.io/github/stars/vzdr/cantic-maze) [cantic-maze](https://github.com/vzdr/cantic-maze) - Multi-platform plugin and proxy that silently shuts AI agents and scanners out of a website and leads them into a maze of fake responses.
+
+---
+
 ### Daily Security Intelligence (2026-12-25)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
