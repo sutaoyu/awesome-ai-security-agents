@@ -15,6 +15,20 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-27)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+*None today.*
+
+#### Security of Agents
+
+* ![Stop-Artex-Against Stars](https://img.shields.io/github/stars/JoasASantos/Stop-Artex-Against) [Stop-Artex-Against](https://github.com/JoasASantos/Stop-Artex-Against) - Open defensive resources against agentic offensive frameworks such as ARTEX, Cairn, PentAGI, and HexStrike, including a manifesto, AI audit prompt, detections, edge configs, decoys, IOCs, and response guides.
+
+---
+
 ### Daily Security Intelligence (2026-12-26)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
