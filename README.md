@@ -15,7 +15,19 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
-_No updates yet this week._
+### Daily Security Intelligence (2026-12-28)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* ![chrome-uaf-hunter Stars](https://img.shields.io/github/stars/ahmtbrt07/chrome-uaf-hunter) [chrome-uaf-hunter](https://github.com/ahmtbrt07/chrome-uaf-hunter) - AI-powered autonomous agent that discovers Use-After-Free vulnerabilities in Chromium through a five-layer pipeline of CVE analysis, static scanning, dynamic fuzzing, validation, and exploit templates.
+
+#### Security of Agents
+
+*None today.*
+
+---
 <!-- WEEKLY_END -->
 
 <!-- CATALOG_START -->
