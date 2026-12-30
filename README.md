@@ -15,6 +15,38 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-30)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent"** [[paper](https://arxiv.org/abs/2612.41673)]
+  > A self-improving S2SHazardAgent translates subseasonal-to-seasonal forecasts into cross-sector early warning and climate resilience in Brazil.
+
+* ![hacking-lab Stars](https://img.shields.io/github/stars/haccer/hacking-lab) [hacking-lab](https://github.com/haccer/hacking-lab) - A repository for building an Ubuntu hacking lab with 90+ bug-bounty, pentesting, red-teaming, Hack The Box, and smart-contract tools, set up by an AI agent.
+
+#### Security of Agents
+
+* [Dec 2026] **"Lookup Is Not All You Need"** [[paper](https://arxiv.org/abs/2612.42224)]
+  > The paper evaluates tool-using AI agents by examining what they investigated before selecting actions, not just the final action.
+
+* [Dec 2026] **"AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance"** [[paper](https://arxiv.org/abs/2612.43320)]
+  > The paper proposes AgentOS governance with approval, scope, and kill-switch controls to mediate autonomous AI agent actions in regulated finance.
+
+* [Dec 2026] **"When Agents Marry: Mathematical Modeling of the "Ritual Trap" and Out-of-Band Communication in Autonomous Swarms"** [[paper](https://arxiv.org/abs/2612.43945)]
+  > The paper models alignment vulnerabilities such as the "ritual trap" and out-of-band communication in autonomous LLM-powered multi-agent swarms.
+
+* [Dec 2026] **"Evaluating Mobile Agent Safety in Real-World Scam Scenarios"** [[paper](https://arxiv.org/abs/2612.44229)]
+  > The paper evaluates mobile agent safety in real-world scam scenarios involving deceptive messages, applications, and websites.
+
+* [Dec 2026] **"Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents"** [[paper](https://arxiv.org/abs/2612.44534)]
+  > The paper audits synthetic benchmarks for LLM agents, showing that validator acceptance alone does not establish behavioral fidelity.
+
+* ![Trapman Stars](https://img.shields.io/github/stars/colombo-77/Trapman) [Trapman](https://github.com/colombo-77/Trapman) - An endless honeypot maze designed to trap AI attack agents.
+
+---
+
 ### Daily Security Intelligence (2026-12-28)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
