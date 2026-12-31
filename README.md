@@ -15,6 +15,34 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2026-12-31)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Dec 2026] **"Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration"** [[paper](https://arxiv.org/abs/2612.46468)]
+  > Benchmarks agentic IoT systems through end-to-end evaluation of collaboration between small and large language models.
+
+#### Security of Agents
+
+* [Dec 2026] **"RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data"** [[paper](https://arxiv.org/abs/2612.45692)]
+  > Proposes RelShield, a maximally permissive shielding approach to enforce standing requirements for tool-using agents operating over relational data.
+
+* [Dec 2026] **"Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange"** [[paper](https://arxiv.org/abs/2612.45723)]
+  > Introduces MASRange to evaluate cross-agent attacks in LLM-based multi-agent systems beyond attack success rates.
+
+* [Dec 2026] **"Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"** [[paper](https://arxiv.org/abs/2612.45789)]
+  > Shows that zero wrong actions is insufficient for robustness and searches for stale-state handoff failures in LLM agents.
+
+* [Dec 2026] **"World Models as Version Spaces: Safe Tool Use under Hidden Rules"** [[paper](https://arxiv.org/abs/2612.45800)]
+  > Models world models as version spaces to support safe tool use when agents face hidden rules.
+
+* [Dec 2026] **"Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems"** [[paper](https://arxiv.org/abs/2612.46899)]
+  > Measures the gap between stated safety safeguards and enacted behavior in tool-mediated agentic systems.
+
+---
+
 ### Daily Security Intelligence (2026-12-30)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
