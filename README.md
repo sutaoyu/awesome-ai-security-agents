@@ -15,6 +15,40 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2027-01-01)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Jan 2027] **"Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games"** [[paper](https://arxiv.org/abs/2612.48435)]
+  > This paper proposes context-aware LLM agents as world-to-game bridges for solving open games in high-stakes domains such as security, defense, resource allocation, auctions, and negotiation.
+
+* ![tameng Stars](https://img.shields.io/github/stars/rahuljoshua77/tameng) [tameng](https://github.com/rahuljoshua77/tameng) - Tameng is a self-hosted threat detection and response tool in one Go binary, including a SIEM server, host agent, web application gateway, Sigma rules, and self-ending blocks.
+
+* ![flawtrail Stars](https://img.shields.io/github/stars/flawtrail/flawtrail) [flawtrail](https://github.com/flawtrail/flawtrail) - Flawtrail is an open-source self-hosted pentest reporting tool for findings, evidence, PDF reports, remediation, and retests, aimed at pentesters, consultants, AI agents, and system owners.
+
+#### Security of Agents
+
+* [Jan 2027] **"When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility"** [[paper](https://arxiv.org/abs/2612.47713)]
+  > This paper examines how blocking an unsafe tool call can still allow harmful outcomes through agent retries or rerouting, and proposes curbing guardrail evasion while preserving utility.
+
+* [Jan 2027] **"Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems"** [[paper](https://arxiv.org/abs/2612.47747)]
+  > This paper argues that placement, rather than aggregate variance, should define the security axis for multi-agent AI systems defending against prompt injection, misinformation, and corrupted tool outputs.
+
+* [Jan 2027] **"Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks"** [[paper](https://arxiv.org/abs/2612.47918)]
+  > This paper studies strategic perspective activation in argumentation, comparing removal versus reversal of blocked attacks.
+
+* [Jan 2027] **"Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails"** [[paper](https://arxiv.org/abs/2612.48039)]
+  > This paper presents Vibe Trading, using LLMs and AI agents to generate quantitative trading strategies from natural language while enforcing deterministic execution guardrails.
+
+* [Jan 2027] **"MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark"** [[paper](https://arxiv.org/abs/2612.48363)]
+  > This paper introduces MICAR-bench, a multi-scenario benchmark for evaluating in-car LLM agents that interpret user requests and call vehicle, navigation, and other services.
+
+* ![bloodwall Stars](https://img.shields.io/github/stars/yanstd888/bloodwall) [bloodwall](https://github.com/yanstd888/bloodwall) - Bloodwall is an agent security firewall written in Blood that provides secret redaction hooks for Claude Code, Codex, and OpenCode, an MCP scanner with hash-pins, a credential guard, and a token budget.
+
+---
+
 ### Daily Security Intelligence (2026-12-31)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
