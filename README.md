@@ -15,6 +15,34 @@ We curate an Awesome List of **AI security agents**, specifically addressing:
 ## This Week
 
 <!-- WEEKLY_START -->
+### Daily Security Intelligence (2027-01-02)
+
+> Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
+
+#### Agents for Security
+
+* [Jan 2027] **"Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems"** [[paper](https://arxiv.org/abs/2612.49412)]
+  > Introduces a multi-aspect human-agent auditing framework for maintaining trustworthy AI in engineering systems.
+
+#### Security of Agents
+
+* [Jan 2027] **"An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR"** [[paper](https://arxiv.org/abs/2612.49247)]
+  > Proposes an agent-native compliance database providing verifiable, tamper-resistant records, erasure, and oversight for AI agents under EU AI Act, DORA, and GDPR requirements.
+
+* [Jan 2027] **"Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices"** [[paper](https://arxiv.org/abs/2612.49335)]
+  > Presents Assayer, an aggressive compilation and conservative release approach for safely deploying tool-using LLM agents on resource-constrained edge devices.
+
+* [Jan 2027] **"SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness"** [[paper](https://arxiv.org/abs/2612.49854)]
+  > Introduces SingGuard-RSI, a unified policy-adaptive decision guardrail with a co-evolving harness to enforce safety policies for autonomous agents.
+
+* [Jan 2027] **"Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty"** [[paper](https://arxiv.org/abs/2612.49213)]
+  > Introduces AuthActBench, a diagnostic benchmark for evaluating authorization-aware action by embodied agents under visual uncertainty.
+
+* [Jan 2027] **"Safety $	imes$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems"** [[paper](https://arxiv.org/abs/2612.50228)]
+  > Presents AgentS$^2$Range, a benchmark for evaluating long-horizon cyber attacks and safety-security interactions in agent-based systems.
+
+---
+
 ### Daily Security Intelligence (2027-01-01)
 
 > Data fetched via arXiv/GitHub APIs and classified by DeepSeek (deepseek-v4-flash).
